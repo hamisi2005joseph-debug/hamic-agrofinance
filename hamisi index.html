@@ -1,0 +1,2357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hamic AgroFinance: Practical frameworks, field guides, real-world case studies, budget templates, and AI assistant links for modern crop farming, livestock & poultry keeping, and agribusiness.">
+    <meta name="keywords" content="Agribusiness, Crop Farming, Irrigation, Poultry, Livestock Keeping, Agricultural Finance, Case Studies, Budgeting, Cash Flow, Tanzania">
+    <meta name="author" content="Hamisi Joseph">
+    <meta property="og:title" content="Hamic AgroFinance — Smart Farming, Agribusiness & Financial Growth">
+    <meta property="og:description" content="Cultivating modern crops, raising healthy livestock and poultry, and building sustainable financial freedom through practical agribusiness frameworks.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://i.ibb.co/8LxfzB27/1796020228376.jpg">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https:;">
+    <title>Hamic AgroFinance — Smart Farming, Agribusiness & Financial Growth</title>
+    <style>
+        :root {
+            --forest: #14532d;
+            --forest-mid: #166534;
+            --forest-soft: rgba(22, 101, 52, 0.09);
+            --amber: #b45309;
+            --amber-light: #d97706;
+            --amber-soft: rgba(180, 83, 9, 0.10);
+            --teal: #0f766e;
+            --teal-soft: rgba(15, 118, 110, 0.10);
+            --ai-indigo: #3730a3;
+            --ai-indigo-hover: #312e81;
+            --bg: #f6f4ee;
+            --bg-alt: #ece8de;
+            --surface: #ffffff;
+            --surface-tint: #faf9f5;
+            --ink: #132a1e;
+            --ink-muted: #52645a;
+            --border: rgba(19, 42, 30, 0.12);
+            --border-strong: rgba(19, 42, 30, 0.22);
+            --radius: 22px;
+            --radius-sm: 12px;
+            --shadow-sm: 0 6px 20px -10px rgba(19, 42, 30, 0.14);
+            --shadow-md: 0 20px 44px -18px rgba(19, 42, 30, 0.2);
+            --transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.72;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        ul { list-style: none; }
+
+        .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 13px 26px; border-radius: 999px; font-size: 0.94rem;
+            font-weight: 650; cursor: pointer; border: none; transition: var(--transition);
+        }
+        .btn-sm { padding: 9px 17px; font-size: 0.85rem; }
+        .btn-primary {
+            background: var(--forest);
+            color: #ffffff;
+            box-shadow: 0 12px 24px -10px rgba(20, 83, 45, 0.55);
+        }
+        .btn-primary:hover {
+            background: var(--forest-mid);
+            transform: translateY(-2px);
+        }
+        .btn-whatsapp {
+            background: #15803d;
+            color: #ffffff;
+            box-shadow: 0 12px 24px -10px rgba(21, 128, 61, 0.45);
+        }
+        .btn-whatsapp:hover {
+            background: #166534;
+            transform: translateY(-2px);
+        }
+        .btn-ai {
+            background: linear-gradient(135deg, var(--ai-indigo), #0f766e);
+            color: #ffffff;
+            box-shadow: 0 12px 24px -10px rgba(55, 48, 163, 0.45);
+        }
+        .btn-ai:hover {
+            filter: brightness(1.08);
+            transform: translateY(-2px);
+        }
+        .btn-ghost {
+            background: var(--surface);
+            color: var(--ink);
+            border: 1px solid var(--border-strong);
+            box-shadow: var(--shadow-sm);
+        }
+        .btn-ghost:hover, .btn-ghost.active-filter, .btn-ghost.active-tab, .btn-ghost.active-case-filter {
+            background: var(--amber-soft);
+            border-color: var(--amber);
+            color: var(--amber);
+        }
+
+        /* Badges & Section Headings */
+        .badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 7px 15px; border-radius: 999px; font-size: 0.8rem;
+            font-weight: 700; letter-spacing: 0.4px;
+            background: var(--forest-soft);
+            color: var(--forest);
+            border: 1px solid rgba(22, 101, 52, 0.2);
+        }
+        .badge .dot {
+            width: 8px; height: 8px; border-radius: 50%;
+            background: var(--amber-light);
+        }
+
+        .section-label {
+            display: inline-block; padding: 5px 14px; border-radius: 999px;
+            font-size: 0.73rem; font-weight: 800; letter-spacing: 1.8px;
+            text-transform: uppercase;
+            background: var(--amber-soft);
+            color: var(--amber);
+            border: 1px solid rgba(180, 83, 9, 0.22);
+            margin-bottom: 12px;
+        }
+        .section-title {
+            font-size: clamp(1.9rem, 3.8vw, 2.65rem);
+            font-weight: 850; line-height: 1.15; margin-bottom: 14px;
+            color: var(--ink);
+            letter-spacing: -0.02em;
+        }
+        .section-subtitle {
+            font-size: 1.04rem; color: var(--ink-muted);
+            max-width: 690px; margin: 0 auto 38px;
+        }
+        .text-center { text-align: center; }
+
+        /* NAVBAR */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            padding: 16px 0; transition: var(--transition);
+            background: rgba(246, 244, 238, 0.78);
+            backdrop-filter: blur(12px);
+        }
+        .navbar.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            border-bottom: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            padding: 13px 0;
+        }
+        .navbar .container { display: flex; align-items: center; justify-content: space-between; }
+        .navbar-brand {
+            display: flex; align-items: center; gap: 11px;
+            font-size: 1.16rem; font-weight: 850; color: var(--ink);
+        }
+        .brand-mark {
+            width: 38px; height: 38px; border-radius: 11px;
+            background: linear-gradient(135deg, var(--forest), var(--amber-light));
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.08rem; color: #fff; font-weight: 900;
+        }
+        .nav-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+        .nav-links a, .nav-links button.nav-ai-link {
+            font-size: 0.85rem; font-weight: 600; color: var(--ink-muted);
+            transition: var(--transition); background: none; border: none;
+            cursor: pointer; font-family: inherit;
+        }
+        .nav-links a:hover, .nav-links button.nav-ai-link:hover { color: var(--forest); }
+        .nav-cta {
+            padding: 9px 16px !important; border-radius: 999px; font-weight: 650; font-size: 0.83rem !important;
+            background: linear-gradient(135deg, var(--ai-indigo), #0f766e) !important;
+            color: #fff !important;
+        }
+        .nav-cta:hover { filter: brightness(1.08); }
+
+        .mobile-toggle {
+            display: none; flex-direction: column; gap: 5px; cursor: pointer;
+            background: none; border: none; padding: 4px;
+        }
+        .mobile-toggle span { width: 24px; height: 2px; background: var(--ink); border-radius: 2px; }
+
+        /* HERO */
+        .hero {
+            padding: 128px 0 72px;
+            background:
+                radial-gradient(circle at 85% 18%, rgba(217, 119, 6, 0.11), transparent 42%),
+                radial-gradient(circle at 12% 75%, rgba(22, 101, 52, 0.10), transparent 45%);
+        }
+        .hero-inner {
+            display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 48px; align-items: center;
+        }
+        .hero h1 {
+            font-size: clamp(2.3rem, 4.8vw, 3.55rem); font-weight: 900;
+            line-height: 1.1; margin: 18px 0 20px; color: var(--ink);
+            letter-spacing: -0.025em;
+        }
+        .hero h1 span {
+            color: var(--forest);
+            border-bottom: 4px solid var(--amber-light);
+            padding-bottom: 2px;
+        }
+        .hero p {
+            font-size: 1.06rem; color: var(--ink-muted); max-width: 585px;
+            margin-bottom: 30px; line-height: 1.8;
+        }
+        .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+        /* PROFILE CARD */
+        .profile-card {
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-radius: 24px;
+            padding: 18px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+        .profile-card:hover { transform: translateY(-4px); }
+        .profile-card img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 16px;
+        }
+        .profile-caption {
+            margin-top: 14px;
+            padding: 13px 15px;
+            border-radius: 14px;
+            background: var(--surface-tint);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .profile-caption strong { display: block; color: var(--ink); font-size: 1rem; }
+        .profile-caption span { color: var(--forest); font-size: 0.83rem; font-weight: 600; }
+        .live-tag {
+            font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.7px; padding: 5px 10px; border-radius: 999px;
+            background: var(--amber-soft); color: var(--amber);
+            border: 1px solid rgba(180, 83, 9, 0.25); white-space: nowrap;
+        }
+
+        /* FOCUS PILLARS */
+        .logos-bar {
+            padding: 38px 0;
+            background: var(--bg-alt);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+        .logos-bar p {
+            text-align: center; font-size: 0.75rem; text-transform: uppercase;
+            letter-spacing: 2px; font-weight: 750; color: var(--ink-muted); margin-bottom: 16px;
+        }
+        .logos-row { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+        .pillar-pill {
+            padding: 8px 18px; border-radius: 999px;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            font-size: 0.88rem; font-weight: 650; color: var(--ink);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* FEATURES */
+        .features { padding: 88px 0; }
+        .features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .feature-card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-top: 4px solid var(--forest-mid);
+            border-radius: var(--radius); padding: 28px 24px;
+            box-shadow: var(--shadow-sm); transition: var(--transition);
+        }
+        .feature-card:nth-child(2n) { border-top-color: var(--amber-light); }
+        .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+        .feature-icon {
+            width: 48px; height: 48px; border-radius: 13px; display: flex;
+            align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 15px;
+            background: var(--bg-alt);
+        }
+        .feature-card h3 { font-size: 1.13rem; font-weight: 750; color: var(--ink); margin-bottom: 9px; }
+        .feature-card p { color: var(--ink-muted); font-size: 0.94rem; }
+
+        /* CASE STUDIES SECTION */
+        .case-studies {
+            padding: 90px 0;
+            background: var(--surface-tint);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+        .case-filters {
+            display: flex; align-items: center; justify-content: center;
+            gap: 10px; flex-wrap: wrap; margin-bottom: 36px;
+        }
+        .cases-grid {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+        }
+        .case-card {
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-top: 5px solid var(--forest);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+        .case-card[data-case-category="livestock"] { border-top-color: var(--amber); }
+        .case-card[data-case-category="finance"] { border-top-color: var(--teal); }
+        .case-card.hidden-case { display: none; }
+        .case-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+        .case-header {
+            display: flex; align-items: center; justify-content: space-between; gap: 10px;
+            margin-bottom: 12px;
+        }
+        .case-badge {
+            font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.9px;
+            padding: 4px 11px; border-radius: 999px;
+            background: var(--forest-soft); color: var(--forest);
+        }
+        .case-card[data-case-category="livestock"] .case-badge {
+            background: var(--amber-soft); color: var(--amber);
+        }
+        .case-card[data-case-category="finance"] .case-badge {
+            background: var(--teal-soft); color: var(--teal);
+        }
+        .case-cycle {
+            font-size: 0.78rem; font-weight: 700; color: var(--ink-muted);
+        }
+        .case-card h3 {
+            font-size: 1.22rem; font-weight: 800; color: var(--ink); margin-bottom: 8px; line-height: 1.3;
+        }
+        .case-context {
+            font-size: 0.92rem; color: var(--ink-muted); margin-bottom: 16px;
+        }
+        .case-numbers {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;
+            margin-bottom: 16px;
+        }
+        .case-num-box {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 11px 13px;
+        }
+        .case-num-box span {
+            display: block; font-size: 0.72rem; text-transform: uppercase;
+            letter-spacing: 0.6px; color: var(--ink-muted); font-weight: 700;
+        }
+        .case-num-box strong {
+            font-size: 0.98rem; color: var(--ink); font-weight: 800;
+        }
+        .case-num-box.highlight strong { color: var(--forest); }
+        .case-takeaway {
+            background: var(--surface-tint);
+            border-left: 3px solid var(--amber);
+            padding: 10px 14px;
+            border-radius: 0 10px 10px 0;
+            font-size: 0.89rem;
+            color: var(--ink);
+            margin-bottom: 18px;
+        }
+        .case-actions {
+            display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+        }
+
+        /* FIELD GUIDES */
+        .guides { padding: 90px 0; background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .guide-controls {
+            display: flex; flex-direction: column; align-items: center; gap: 14px;
+            margin-bottom: 36px;
+        }
+        .guide-search-wrap {
+            width: 100%; max-width: 460px; position: relative;
+        }
+        .guide-search-input {
+            width: 100%; padding: 12px 18px; border-radius: 999px;
+            border: 1px solid var(--border-strong); background: var(--surface);
+            color: var(--ink); font-size: 0.93rem; font-family: inherit;
+            box-shadow: var(--shadow-sm);
+        }
+        .guide-search-input:focus { outline: none; border-color: var(--forest); }
+        .guide-filters {
+            display: flex; align-items: center; justify-content: center;
+            gap: 10px; flex-wrap: wrap;
+        }
+        .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+        .guide-card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-left: 5px solid var(--forest);
+            border-radius: var(--radius); padding: 28px;
+            display: flex; flex-direction: column; justify-content: space-between;
+            box-shadow: var(--shadow-sm); transition: var(--transition);
+        }
+        .guide-card[data-category="livestock"] { border-left-color: var(--amber); }
+        .guide-card[data-category="finance"] { border-left-color: var(--teal); }
+        .guide-card.hidden-guide { display: none; }
+        .guide-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+        .guide-meta {
+            display: flex; align-items: center; justify-content: space-between; gap: 10px;
+            margin-bottom: 12px; font-size: 0.75rem; color: var(--forest); font-weight: 800;
+            text-transform: uppercase; letter-spacing: 1px;
+        }
+        .guide-meta span:last-child {
+            padding: 3px 10px; border-radius: 999px;
+            background: var(--bg-alt); color: var(--ink-muted);
+        }
+        .guide-card h3 { font-size: 1.2rem; font-weight: 800; color: var(--ink); margin-bottom: 10px; line-height: 1.32; }
+        .guide-summary { color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 18px; }
+        .guide-full {
+            display: none; border-top: 1px dashed var(--border-strong);
+            padding-top: 16px; margin-top: 4px; margin-bottom: 18px;
+            color: var(--ink); font-size: 0.93rem;
+        }
+        .guide-card.open .guide-full { display: block; }
+        .guide-full p { margin-bottom: 10px; color: var(--ink-muted); }
+        .guide-full ul { margin: 8px 0 12px; }
+        .guide-full li { padding: 5px 0 5px 18px; position: relative; }
+        .guide-full li::before { content: '▪'; position: absolute; left: 2px; color: var(--amber); }
+        .guide-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .read-time { font-size: 0.82rem; color: var(--ink-muted); font-weight: 600; }
+        .empty-guides-msg {
+            grid-column: 1 / -1; text-align: center; padding: 36px 20px;
+            background: var(--surface); border: 1px dashed var(--border-strong);
+            border-radius: var(--radius); color: var(--ink-muted); font-weight: 600;
+        }
+
+        /* PASSWORD-PROTECTED POST WRITER */
+        .post-writer-section { padding: 90px 0; background: var(--bg); }
+        .writer-box {
+            max-width: 820px; margin: 0 auto;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-top: 5px solid var(--amber);
+            border-radius: var(--radius); padding: 34px; box-shadow: var(--shadow-md);
+        }
+        .lock-panel { text-align: center; max-width: 440px; margin: 0 auto; }
+        .lock-panel p { color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 18px; }
+        .lock-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+        .lock-row input {
+            flex: 1; min-width: 200px; padding: 11px 15px;
+            border-radius: var(--radius-sm); border: 1px solid var(--border-strong);
+            background: var(--surface-tint); color: var(--ink); font-size: 0.95rem;
+        }
+        .status-msg {
+            margin-top: 12px; font-size: 0.88rem; font-weight: 650; min-height: 22px;
+        }
+        .status-err { color: #b91c1c; }
+        .status-ok { color: var(--forest); }
+        .writer-editor { display: none; margin-top: 8px; }
+        .writer-editor.unlocked { display: block; }
+        .writer-top-bar {
+            display: flex; align-items: center; justify-content: space-between; gap: 12px;
+            flex-wrap: wrap; padding-bottom: 16px; margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        .writer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .writer-field { margin-bottom: 16px; }
+        .writer-field label { display: block; font-size: 0.83rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+        .writer-field input, .writer-field select, .writer-field textarea {
+            width: 100%; padding: 11px 14px; border-radius: var(--radius-sm);
+            border: 1px solid var(--border-strong); background: var(--surface-tint);
+            color: var(--ink); font-size: 0.93rem; font-family: inherit;
+        }
+        .writer-field textarea { min-height: 110px; resize: vertical; }
+        .writer-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+        .code-export-box {
+            display: none; margin-top: 20px; padding-top: 18px;
+            border-top: 1px dashed var(--border-strong);
+        }
+        .code-export-box.visible { display: block; }
+        .code-export-box textarea {
+            width: 100%; min-height: 140px; padding: 12px;
+            border-radius: var(--radius-sm); border: 1px solid var(--border-strong);
+            background: var(--bg-alt); color: var(--ink);
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.82rem; margin-bottom: 10px;
+        }
+
+        /* TOOLBOX */
+        .toolbox { padding: 90px 0; background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .toolbox-tabs {
+            display: flex; align-items: center; justify-content: center;
+            gap: 12px; flex-wrap: wrap; margin-bottom: 36px;
+        }
+        .toolbox-panel { display: none; }
+        .toolbox-panel.active-panel { display: block; }
+        .budget-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 24px; }
+        .budget-card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm);
+        }
+        .budget-card h3 { color: var(--ink); font-size: 1.18rem; margin-bottom: 6px; }
+        .budget-card .sub { color: var(--amber); font-size: 0.83rem; font-weight: 700; margin-bottom: 16px; display: block; }
+        .budget-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 0.9rem; }
+        .budget-table th, .budget-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+        .budget-table th { color: var(--ink); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.7px; background: var(--surface-tint); }
+        .budget-table td:last-child, .budget-table th:last-child { text-align: right; color: var(--forest); font-weight: 650; }
+        .budget-note { color: var(--ink-muted); font-size: 0.9rem; }
+
+        .calc-card {
+            background: var(--surface); border: 2px solid rgba(22, 101, 52, 0.22);
+            border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow-sm);
+        }
+        .calc-card-top {
+            display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 6px;
+        }
+        .calc-card h3 { color: var(--ink); font-size: 1.2rem; }
+        .calc-scenario-tag {
+            font-size: 0.78rem; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+            background: var(--forest-soft); color: var(--forest);
+        }
+        .calc-card > p { color: var(--ink-muted); font-size: 0.92rem; margin-bottom: 20px; }
+        .calc-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+        .calc-field label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+        .calc-field input {
+            width: 100%; padding: 11px 14px; border-radius: var(--radius-sm);
+            border: 1px solid var(--border-strong); background: var(--surface-tint);
+            color: var(--ink); font-size: 0.95rem; font-family: inherit;
+        }
+        .calc-field input:focus { outline: none; border-color: var(--forest); }
+        .calc-results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+        .calc-result-box {
+            background: var(--bg-alt); border: 1px solid var(--border);
+            border-radius: 14px; padding: 16px;
+        }
+        .calc-result-box span {
+            display: block; font-size: 0.75rem; text-transform: uppercase;
+            letter-spacing: 0.8px; color: var(--ink-muted); font-weight: 700; margin-bottom: 4px;
+        }
+        .calc-result-box strong { font-size: 1.22rem; color: var(--forest); }
+
+        .glossary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .glossary-card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius-sm); padding: 20px; box-shadow: var(--shadow-sm);
+        }
+        .glossary-card h4 { color: var(--amber); font-size: 0.98rem; margin-bottom: 6px; }
+        .glossary-card p { color: var(--ink-muted); font-size: 0.9rem; }
+
+        /* SHOWCASE */
+        .showcase { padding: 90px 0; }
+        .showcase-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 52px; align-items: center; }
+        .showcase-content .section-title { text-align: left; }
+        .showcase-content > p { color: var(--ink-muted); margin-bottom: 22px; }
+        .showcase-list { margin-bottom: 28px; }
+        .showcase-list li { display: flex; align-items: flex-start; gap: 13px; padding: 8px 0; }
+        .showcase-list .check {
+            width: 24px; height: 24px; border-radius: 7px; flex-shrink: 0;
+            background: var(--forest); color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.78rem; margin-top: 2px; font-weight: 700;
+        }
+        .showcase-box {
+            background: var(--surface); border: 1px solid var(--border-strong);
+            border-radius: 22px; padding: 30px; box-shadow: var(--shadow-md);
+        }
+        .showcase-box h3 { color: var(--ink); font-size: 1.28rem; margin-bottom: 10px; }
+        .showcase-box p { color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 18px; }
+        .mini-stat { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .mini-stat div {
+            background: var(--surface-tint); border: 1px solid var(--border);
+            border-radius: 14px; padding: 15px;
+        }
+        .mini-stat strong { display: block; color: var(--forest); font-size: 1.04rem; }
+        .mini-stat span { color: var(--ink-muted); font-size: 0.82rem; }
+
+        /* HOW IT WORKS */
+        .how-it-works { padding: 90px 0; background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+        .step-card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius); padding: 34px 24px; text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+        .step-num {
+            width: 52px; height: 52px; border-radius: 50%; margin: 0 auto 16px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.2rem; font-weight: 850; color: #fff;
+            background: linear-gradient(135deg, var(--forest), var(--amber));
+        }
+        .step-card h3 { font-size: 1.14rem; font-weight: 750; color: var(--ink); margin-bottom: 8px; }
+        .step-card p { color: var(--ink-muted); font-size: 0.93rem; }
+
+        /* METRICS */
+        .metrics { padding: 56px 0; }
+        .metrics-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+            background: var(--forest); color: #fff;
+            border-radius: 22px; padding: 40px 28px; box-shadow: var(--shadow-md);
+        }
+        .metric { text-align: center; }
+        .metric .value { font-size: 2.3rem; font-weight: 900; color: #fde68a; margin-bottom: 4px; }
+        .metric .label { font-size: 0.78rem; color: rgba(255,255,255,0.85); text-transform: uppercase; letter-spacing: 1px; font-weight: 650; }
+
+        /* FAQ */
+        .faq { padding: 90px 0; background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .faq-list { max-width: 760px; margin: 0 auto; }
+        .faq-item {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius-sm); margin-bottom: 12px; overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        .faq-question {
+            width: 100%; padding: 19px 22px; background: none; border: none;
+            text-align: left; font-size: 0.97rem; font-weight: 700;
+            color: var(--ink); cursor: pointer;
+            display: flex; align-items: center; justify-content: space-between; gap: 16px;
+            font-family: inherit;
+        }
+        .faq-question .arrow { font-size: 1.3rem; transition: var(--transition); color: var(--amber); }
+        .faq-item.active .faq-question .arrow { transform: rotate(45deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+        .faq-answer-inner { padding: 0 22px 19px; color: var(--ink-muted); font-size: 0.93rem; }
+
+        /* CTA */
+        .cta-section { padding: 90px 0; text-align: center; }
+        .cta-box {
+            background: var(--surface); border: 2px solid rgba(180, 83, 9, 0.25);
+            border-radius: 24px; padding: 62px 34px; max-width: 840px; margin: 0 auto;
+            box-shadow: var(--shadow-md);
+        }
+        .cta-box h2 { font-size: clamp(1.75rem, 3.4vw, 2.35rem); font-weight: 850; color: var(--ink); margin-bottom: 12px; }
+        .cta-box p { font-size: 1.03rem; color: var(--ink-muted); max-width: 560px; margin: 0 auto 28px; }
+        .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+        /* CONTACT */
+        .contact { padding: 90px 0; background: var(--bg-alt); border-top: 1px solid var(--border); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; }
+        .contact-info h3 { font-size: 1.38rem; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+        .contact-info > p { color: var(--ink-muted); margin-bottom: 24px; }
+        .contact-detail { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+        .contact-detail .icon-box {
+            width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+            background: var(--surface); border: 1px solid var(--border-strong);
+            display: flex; align-items: center; justify-content: center; font-size: 1rem;
+        }
+        .contact-detail .label { font-size: 0.72rem; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        .contact-detail .value { font-weight: 700; font-size: 0.95rem; color: var(--ink); }
+        .contact-form {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow-sm);
+        }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; font-size: 0.83rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 12px 15px; border: 1px solid var(--border-strong);
+            border-radius: var(--radius-sm); font-size: 0.93rem; font-family: inherit;
+            background: var(--surface-tint); color: var(--ink);
+        }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--forest); }
+        .form-group textarea { resize: vertical; min-height: 108px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+        /* FOOTER */
+        .footer { background: var(--ink); color: rgba(255,255,255,0.8); padding: 60px 0 0; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 44px; }
+        .footer-brand .name { font-size: 1.24rem; font-weight: 850; color: #fff; margin-bottom: 10px; }
+        .footer-brand p { font-size: 0.9rem; color: rgba(255,255,255,0.7); max-width: 340px; }
+        .footer-col h4 { color: #fde68a; font-size: 0.84rem; font-weight: 750; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 1px; }
+        .footer-col a, .footer-col button.footer-ai-btn {
+            display: block; padding: 5px 0; font-size: 0.9rem; color: rgba(255,255,255,0.75);
+            background: none; border: none; cursor: pointer; font-family: inherit; text-align: left;
+        }
+        .footer-col a:hover, .footer-col button.footer-ai-btn:hover { color: #fff; }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.12);
+            padding: 18px 0; display: flex; align-items: center; justify-content: space-between;
+            font-size: 0.83rem; color: rgba(255,255,255,0.65);
+        }
+
+        /* FLOATING AI ASSISTANT BUTTON & MODAL */
+        .floating-ai-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1100;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 20px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--ai-indigo), #0f766e);
+            color: #ffffff;
+            font-weight: 750;
+            font-size: 0.9rem;
+            border: 2px solid rgba(255, 255, 255, 0.28);
+            box-shadow: 0 16px 36px -10px rgba(19, 42, 30, 0.45);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .floating-ai-btn:hover {
+            transform: translateY(-3px) scale(1.02);
+        }
+        .ai-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 1200;
+            background: rgba(19, 42, 30, 0.58);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .ai-modal-backdrop.open {
+            display: flex;
+        }
+        .ai-modal {
+            width: 100%;
+            max-width: 560px;
+            background: var(--surface);
+            border: 1px solid var(--border-strong);
+            border-top: 5px solid var(--ai-indigo);
+            border-radius: 24px;
+            padding: 28px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+        }
+        .ai-modal-top {
+            display: flex; align-items: center; justify-content: space-between; gap: 12px;
+            margin-bottom: 10px;
+        }
+        .ai-modal-top h3 {
+            font-size: 1.26rem; font-weight: 850; color: var(--ink);
+        }
+        .ai-close-btn {
+            width: 34px; height: 34px; border-radius: 50%;
+            border: 1px solid var(--border-strong); background: var(--surface-tint);
+            color: var(--ink); font-size: 1.2rem; cursor: pointer;
+        }
+        .ai-modal > p {
+            color: var(--ink-muted); font-size: 0.92rem; margin-bottom: 16px;
+        }
+        .ai-prompt-chips {
+            display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;
+        }
+        .ai-chip {
+            padding: 7px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 650;
+            background: var(--bg); color: var(--ink); border: 1px solid var(--border-strong);
+            cursor: pointer; transition: var(--transition); font-family: inherit;
+        }
+        .ai-chip:hover {
+            background: var(--forest-soft); border-color: var(--forest); color: var(--forest);
+        }
+        .ai-question-box {
+            width: 100%; min-height: 86px; padding: 12px 14px;
+            border-radius: var(--radius-sm); border: 1px solid var(--border-strong);
+            background: var(--surface-tint); color: var(--ink); font-family: inherit;
+            font-size: 0.93rem; margin-bottom: 16px; resize: vertical;
+        }
+        .ai-links-row {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+        }
+
+        @media (max-width: 960px) {
+            .hero-inner, .showcase-grid, .contact-grid, .features-grid, .cases-grid, .guides-grid, .budget-grid, .glossary-grid, .steps-grid, .footer-grid, .calc-inputs, .calc-results, .writer-grid {
+                grid-template-columns: 1fr;
+            }
+            .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero-inner { text-align: center; }
+            .hero p, .showcase-content .section-title { margin-left: auto; margin-right: auto; text-align: center; }
+            .hero-actions { justify-content: center; }
+            .profile-card { max-width: 390px; margin: 0 auto; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-toggle { display: flex; }
+            .nav-links.open {
+                display: flex; flex-direction: column; position: absolute;
+                top: 100%; left: 0; right: 0; background: var(--surface);
+                padding: 20px 24px; border-bottom: 1px solid var(--border); gap: 14px;
+            }
+            .form-row, .case-numbers, .ai-links-row { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+            .floating-ai-btn { bottom: 16px; right: 16px; padding: 12px 16px; font-size: 0.84rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">
+                <div class="brand-mark">H</div>
+                <span>Hamic AgroFinance</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#case-studies">Case Studies</a></li>
+                <li><a href="#guides">Field Guides</a></li>
+                <li><a href="#toolbox">Budget & Glossary</a></li>
+                <li><a href="#post-writer">Post Writer</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button type="button" class="nav-cta open-ai-modal">✨ Ask AgroFinance AI</button></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-inner">
+                <div>
+                    <div class="badge"><span class="dot"></span> Smart Agribusiness Hub</div>
+                    <h1>Growing Profitable <span>Farms, Livestock</span> & Smart Financial Ventures</h1>
+                    <p>Cultivating modern crops, raising healthy livestock and poultry, and building sustainable financial freedom through practical agribusiness frameworks, real-world case studies, and field guides.</p>
+                    <div class="hero-actions">
+                        <a href="#case-studies" class="btn btn-primary">Explore Case Studies</a>
+                        <button type="button" class="btn btn-ai open-ai-modal">✨ Ask AgroFinance AI</button>
+                        <a href="https://wa.me/255660662526" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Chat on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="profile-card">
+                    <img src="https://i.ibb.co/8LxfzB27/1796020228376.jpg" alt="Hamisi Joseph — Hamic AgroFinance" referrerpolicy="no-referrer">
+                    <div class="profile-caption">
+                        <div>
+                            <strong>Hamisi Joseph</strong>
+                            <span>Crop Farming · Livestock · Smart Finance</span>
+                        </div>
+                        <span class="live-tag">Agro & Finance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOCUS PILLARS -->
+    <section class="logos-bar">
+        <div class="container">
+            <p>Core Focus Pillars</p>
+            <div class="logos-row">
+                <span class="pillar-pill">Crop & Irrigation</span>
+                <span class="pillar-pill">Livestock & Poultry</span>
+                <span class="pillar-pill">Agribusiness</span>
+                <span class="pillar-pill">Smart Finance</span>
+                <span class="pillar-pill">Sustainability</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <div class="container text-center">
+            <span class="section-label">Features</span>
+            <h2 class="section-title">What We Focus On</h2>
+            <p class="section-subtitle">Practical pillars connecting modern crop farming, livestock keeping, agribusiness planning, and disciplined financial growth.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Modern Crop & Irrigation</h3>
+                    <p>Practical guidance on crop production, soil and water management, and efficient farming practices for dependable yields.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🐔</div>
+                    <h3>Profitable Livestock Keeping</h3>
+                    <p>Actionable insights on poultry and livestock care, feeding, health routines, and commercial animal husbandry.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Agribusiness & Smart Finance</h3>
+                    <p>Combining market-driven agribusiness planning with budgeting, cost control, and sustainable financial growth.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Records & Smart Insights</h3>
+                    <p>Track farm yields, livestock performance, expenses, and profits to make clear, informed decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Risk & Health Management</h3>
+                    <p>Protect crops and livestock through consistent biosecurity, disease prevention, and steady operational routines.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Scalable Agribusiness Growth</h3>
+                    <p>Build a strong foundation that scales smoothly from small starter plots and flocks to larger commercial ventures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDIES ACROSS ALL PILLARS -->
+    <section class="case-studies" id="case-studies">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label">Real-World Case Studies</span>
+                <h2 class="section-title">Practical Numbers Across Crops, Livestock & Finance</h2>
+                <p class="section-subtitle">Illustrative cycle breakdowns (in TZS) showing how unit costs, break-even thresholds, and reinvestment work across every focus area. Click <strong>Load into Calculator</strong> to test your own numbers.</p>
+            </div>
+
+            <div class="case-filters" role="group" aria-label="Filter case studies by pillar">
+                <button type="button" class="btn btn-ghost btn-sm active-case-filter" data-case-filter="all">All Case Studies (6)</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-case-filter="crop">Crop & Irrigation (2)</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-case-filter="livestock">Livestock & Poultry (2)</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-case-filter="finance">Agribusiness & Finance (2)</button>
+            </div>
+
+            <div class="cases-grid">
+                <!-- Case Study 1: Crop & Irrigation -->
+                <article class="case-card" data-case-category="crop">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Crop & Irrigation</span>
+                            <span class="case-cycle">Cycle: 90–110 Days</span>
+                        </div>
+                        <h3>Case 01: 1-Acre Drip-Irrigated Tomato Cycle</h3>
+                        <p class="case-context">Dry-season irrigated horticulture using mulching, scheduled early-morning watering, and weekly scouting to protect fruit quality.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Total Cycle Cost</span><strong>TZS 3,200,000</strong></div>
+                            <div class="case-num-box"><span>Marketable Output</span><strong>320 Crates (20 kg)</strong></div>
+                            <div class="case-num-box"><span>Break-Even / Crate</span><strong>TZS 10,000</strong></div>
+                            <div class="case-num-box highlight"><span>Net Surplus (@ 15,000)</span><strong>+TZS 1,600,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Scheduled drip watering and mulching cut fuel pumping hours by ~25%, keeping unit cost well below off-peak market prices.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="1-Acre Tomato Cycle (Crates)" data-cost="3200000" data-units="320" data-price="15000">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 14</a>
+                    </div>
+                </article>
+
+                <!-- Case Study 2: Crop & Irrigation -->
+                <article class="case-card" data-case-category="crop">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Crop & Irrigation</span>
+                            <span class="case-cycle">Cycle: 120 Days</span>
+                        </div>
+                        <h3>Case 02: 2-Acre Improved Maize & Soil Moisture Plan</h3>
+                        <p class="case-context">Certified hybrid seed, timely basal & top-dress fertilizer splits, and dry-bag post-harvest storage to avoid peak-harvest distress selling.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Total Cycle Cost</span><strong>TZS 1,500,000</strong></div>
+                            <div class="case-num-box"><span>Marketable Output</span><strong>30 Bags (100 kg)</strong></div>
+                            <div class="case-num-box"><span>Break-Even / Bag</span><strong>TZS 50,000</strong></div>
+                            <div class="case-num-box highlight"><span>Net Surplus (@ 75,000)</span><strong>+TZS 750,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Holding properly dried grain for 6–8 weeks post-harvest lifted selling price by TZS 25,000/bag above farm-gate rush rates.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="2-Acre Maize Cycle (100kg Bags)" data-cost="1500000" data-units="30" data-price="75000">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 19</a>
+                    </div>
+                </article>
+
+                <!-- Case Study 3: Livestock & Poultry -->
+                <article class="case-card" data-case-category="livestock">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Livestock & Poultry</span>
+                            <span class="case-cycle">Cycle: 6 Weeks</span>
+                        </div>
+                        <h3>Case 03: 500-Bird Commercial Broiler Poultry Batch</h3>
+                        <p class="case-context">Strict footbath biosecurity, clean brooding warmth, feeder height adjustment to stop floor waste, and pre-booked wholesale buyers.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Total Batch Cost</span><strong>TZS 3,360,000</strong></div>
+                            <div class="case-num-box"><span>Finished Birds (96%)</span><strong>480 Birds</strong></div>
+                            <div class="case-num-box"><span>Break-Even / Bird</span><strong>TZS 7,000</strong></div>
+                            <div class="case-num-box highlight"><span>Net Surplus (@ 9,000)</span><strong>+TZS 960,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Feed accounted for ~68% of total spend; preventing feeder spillage saved nearly 3 bags of feed over the 42-day cycle.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="500-Bird Broiler Batch (Birds)" data-cost="3360000" data-units="480" data-price="9000">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 15</a>
+                    </div>
+                </article>
+
+                <!-- Case Study 4: Livestock & Poultry -->
+                <article class="case-card" data-case-category="livestock">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Livestock & Poultry</span>
+                            <span class="case-cycle">Monthly Production View</span>
+                        </div>
+                        <h3>Case 04: 200-Layer Flock Monthly Egg Cash-Flow Check</h3>
+                        <p class="case-context">Peak-lay monthly tracking at 82% average production (~164 eggs/day) with structured tray grading and repeat retail shop deliveries.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Monthly Feed & Care</span><strong>TZS 1,066,000</strong></div>
+                            <div class="case-num-box"><span>Monthly Egg Output</span><strong>164 Trays (30 eggs)</strong></div>
+                            <div class="case-num-box"><span>Break-Even / Tray</span><strong>TZS 6,500</strong></div>
+                            <div class="case-num-box highlight"><span>Monthly Surplus (@ 9,000)</span><strong>+TZS 410,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Setting aside 15% of monthly egg surplus into a flock-replacement reserve prevents capital shock when birds reach culling age.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="200-Layer Monthly Output (Trays)" data-cost="1066000" data-units="164" data-price="9000">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 04</a>
+                    </div>
+                </article>
+
+                <!-- Case Study 5: Agribusiness & Finance -->
+                <article class="case-card" data-case-category="finance">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Agribusiness & Finance</span>
+                            <span class="case-cycle">Cycle: 30-Day Turnover</span>
+                        </div>
+                        <h3>Case 05: Value-Added Graded & Packaged Rice Lot</h3>
+                        <p class="case-context">Sourcing paddy at harvest, milling, destoning/grading, and packing into clean 5 kg branded bags for urban household and mini-mart buyers.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Paddy, Milling & Bags</span><strong>TZS 2,200,000</strong></div>
+                            <div class="case-num-box"><span>Salable Graded Rice</span><strong>1,000 kg</strong></div>
+                            <div class="case-num-box"><span>Break-Even / kg</span><strong>TZS 2,200</strong></div>
+                            <div class="case-num-box highlight"><span>Net Surplus (@ 2,900/kg)</span><strong>+TZS 700,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Clean grading and 5 kg retail packaging unlocked TZS 700/kg higher margin than selling ungraded bulk sacks.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="Graded & Packaged Rice (kg)" data-cost="2200000" data-units="1000" data-price="2900">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 11</a>
+                    </div>
+                </article>
+
+                <!-- Case Study 6: Agribusiness & Finance -->
+                <article class="case-card" data-case-category="finance">
+                    <div>
+                        <div class="case-header">
+                            <span class="case-badge">Agribusiness & Finance</span>
+                            <span class="case-cycle">Quarterly Integrated Plan</span>
+                        </div>
+                        <h3>Case 06: Integrated Vegetable + Poultry Cash-Flow Model</h3>
+                        <p class="case-context">Pairing fast 6-week poultry batches with a 12-week irrigated vegetable plot so poultry cash funds crop labor and poultry manure enriches soil.</p>
+                        <div class="case-numbers">
+                            <div class="case-num-box"><span>Combined Quarter Cost</span><strong>TZS 4,500,000</strong></div>
+                            <div class="case-num-box"><span>Combined Revenue</span><strong>TZS 6,300,000</strong></div>
+                            <div class="case-num-box"><span>Reinvestment (60%)</span><strong>TZS 1,080,000</strong></div>
+                            <div class="case-num-box highlight"><span>Net Quarterly Surplus</span><strong>+TZS 1,800,000</strong></div>
+                        </div>
+                        <p class="case-takeaway"><strong>Key Lesson:</strong> Staggering enterprises eliminated mid-season cash gaps and reduced synthetic fertilizer purchases on the vegetable plot.</p>
+                    </div>
+                    <div class="case-actions">
+                        <button type="button" class="btn btn-primary btn-sm load-case-calc" data-label="Integrated Venture (Revenue Units)" data-cost="4500000" data-units="100" data-price="63000">Load into Calculator</button>
+                        <a href="#guides" class="btn btn-ghost btn-sm">Related Guide 13</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FIELD GUIDES & ARTICLES -->
+    <section class="guides" id="guides">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label">Field Guides & Articles</span>
+                <h2 class="section-title">Practical Reads on Agriculture, Agribusiness & Finance</h2>
+                <p class="section-subtitle">Search or filter practical guides designed to help farmers, livestock keepers, and agri-entrepreneurs connect daily execution with smart money management.</p>
+            </div>
+
+            <div class="guide-controls">
+                <div class="guide-search-wrap">
+                    <input type="search" id="guideSearchInput" class="guide-search-input" placeholder="Search guides (e.g., irrigation, poultry, cash flow, budget)..." aria-label="Search field guides">
+                </div>
+                <div class="guide-filters" role="group" aria-label="Filter articles by topic">
+                    <button type="button" class="btn btn-ghost btn-sm active-filter" data-filter="all" id="allGuidesBtn">All Guides (20)</button>
+                    <button type="button" class="btn btn-ghost btn-sm" data-filter="crop">Crop & Water</button>
+                    <button type="button" class="btn btn-ghost btn-sm" data-filter="livestock">Livestock & Poultry</button>
+                    <button type="button" class="btn btn-ghost btn-sm" data-filter="finance">Finance & Agribusiness</button>
+                </div>
+            </div>
+
+            <div class="guides-grid" id="guidesGrid">
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Integrated System</span><span>Guide 01</span></div>
+                        <h3>Connecting Crop Farming, Livestock, and Finance into One System</h3>
+                        <p class="guide-summary">Why treating production, markets, and cash flow as one connected system helps prevent seasonal cash crunches and builds steady profitability.</p>
+                        <div class="guide-full">
+                            <p>Many agricultural ventures work hard all season yet struggle to see clear net profit because farm production, market timing, and financial records are handled separately.</p>
+                            <ul>
+                                <li><strong>Production (Output):</strong> Combine soil and water care on crops with clean housing, proper nutrition, and disease prevention in livestock or poultry.</li>
+                                <li><strong>Market & Value (Demand):</strong> Plan planting and production cycles around realistic buyer demand, quality standards, and post-harvest handling.</li>
+                                <li><strong>Finance & Reinvestment (Sustainability):</strong> Separate business cash from personal expenses, record every cost, and reinvest part of the profit into the next cycle.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Agricultural Finance</span><span>Guide 02</span></div>
+                        <h3>Practical Farm & Livestock Budgeting: Avoiding Hidden Costs</h3>
+                        <p class="guide-summary">How to spot hidden operational expenses early, calculate unit costs accurately, and protect working capital across every cycle.</p>
+                        <div class="guide-full">
+                            <p>Financial pressure in farming and livestock keeping often comes from overlooked recurring costs rather than a single major expense.</p>
+                            <ul>
+                                <li><strong>Protect Working Capital:</strong> Keep funds ready for ongoing feed, fertilizer, water/irrigation, vaccines, labor, and transport—not just initial seed or stock purchase.</li>
+                                <li><strong>Calculate Unit Cost:</strong> Know your cost per kilogram, bag, tray, or mature bird/animal so you can price with confidence and spot unprofitable leaks early.</li>
+                                <li><strong>Build a Contingency Buffer:</strong> Set aside a small reserve for weather shifts, price fluctuations, or unexpected operational delays.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Crop & Irrigation</span><span>Guide 03</span></div>
+                        <h3>Smart Water Use, Soil Care & Timing in Crop Production</h3>
+                        <p class="guide-summary">Practical principles for managing moisture, protecting soil fertility, and matching field routines to crop growth stages.</p>
+                        <div class="guide-full">
+                            <p>Efficient water and soil management reduces crop stress and helps protect yields when rainfall patterns become irregular.</p>
+                            <ul>
+                                <li><strong>Match Water to Growth Stages:</strong> Focus moisture availability on sensitive stages such as establishment, flowering, and fruit or grain fill rather than watering blindly.</li>
+                                <li><strong>Protect Soil Structure & Fertility:</strong> Avoid unnecessary soil compaction, maintain organic matter where possible, and plan nutrient application carefully.</li>
+                                <li><strong>Scout Early & Regularly:</strong> Walk the field consistently to catch weeds, pests, or nutrient stress while intervention is still simple and affordable.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="livestock">
+                    <div>
+                        <div class="guide-meta"><span>Poultry & Livestock</span><span>Guide 04</span></div>
+                        <h3>Poultry & Livestock Biosecurity, Feeding & Daily Routines</h3>
+                        <p class="guide-summary">How clean housing, reliable water, balanced nutrition, and strict disease prevention protect flock and herd profitability.</p>
+                        <div class="guide-full">
+                            <p>In poultry and livestock keeping, health and feed efficiency determine whether a batch finishes strong or loses margin to preventable setbacks.</p>
+                            <ul>
+                                <li><strong>Housing & Ventilation:</strong> Keep shelters dry, clean, and well-ventilated with comfortable stocking density and dry bedding.</li>
+                                <li><strong>Clean Water & Stage-Appropriate Feed:</strong> Provide continuous clean water and match feed quality to age and production goals to avoid feed waste.</li>
+                                <li><strong>Biosecurity & Record Keeping:</strong> Control visitor/equipment movement, follow vaccination and health schedules, and track daily feed intake and health notes.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Cash Flow</span><span>Guide 05</span></div>
+                        <h3>Managing Cash Flow Between Harvests and Sales Cycles</h3>
+                        <p class="guide-summary">Why profitable ventures can still face cash shortages—and how to map inflows and outflows across planting and production cycles.</p>
+                        <div class="guide-full">
+                            <p>A business can look profitable on paper at harvest yet run short of cash during mid-cycle expenses if timing is not planned ahead.</p>
+                            <ul>
+                                <li><strong>Map Inflows vs. Outflows:</strong> List expected weekly or monthly expenses alongside realistic dates when sales revenue actually arrives.</li>
+                                <li><strong>Avoid Mixing Personal & Farm Cash:</strong> Keep clear boundaries so money meant for feed, inputs, or next-cycle capital is not spent informally.</li>
+                                <li><strong>Stagger Cycles Where Practical:</strong> Staggering batches or crops can help smooth cash availability instead of relying on a single lump-sum payout.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">3 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Markets & Value</span><span>Guide 06</span></div>
+                        <h3>Market Planning & Reducing Post-Harvest or Handling Losses</h3>
+                        <p class="guide-summary">Connecting production decisions to real buyers, quality standards, and proper handling so hard-earned output is not lost before sale.</p>
+                        <div class="guide-full">
+                            <p>Growing or raising a strong product is only half the work; getting it to the right buyer in good condition secures the real return.</p>
+                            <ul>
+                                <li><strong>Know Buyer Expectations Before Peak Supply:</strong> Understand quality grading, packaging or transport requirements, and seasonal price patterns early.</li>
+                                <li><strong>Minimize Spoilage & Rough Handling:</strong> Proper harvesting timing, clean handling, and dry/cool storage protect quality and bargaining power.</li>
+                                <li><strong>Compare Selling Channels:</strong> Weigh farm-gate sales against local markets or bulk buyers after accounting for transport cost, time, and risk.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Records & Decisions</span><span>Guide 07</span></div>
+                        <h3>Simple Farm & Flock Record Keeping That Drives Better Decisions</h3>
+                        <p class="guide-summary">A practical checklist of simple logs every farmer and livestock keeper should track to measure real performance season after season.</p>
+                        <div class="guide-full">
+                            <p>Good records do not need to be complicated—consistency matters far more than complex spreadsheets you stop updating after two weeks.</p>
+                            <ul>
+                                <li><strong>Input & Expense Log:</strong> Record seeds, fertilizer, irrigation fuel/power, feed, veterinary/health items, labor, and transport with dates and amounts.</li>
+                                <li><strong>Output & Sales Log:</strong> Track harvested quantities, flock/herd counts, grades/weights, buyer prices, and whether payment was cash or credit.</li>
+                                <li><strong>Cycle Review Notes:</strong> At the end of each cycle, write down what went well, what cost more than planned, and one improvement for next time.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">3 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="livestock">
+                    <div>
+                        <div class="guide-meta"><span>Phased Growth</span><span>Guide 08</span></div>
+                        <h3>Scaling Step-by-Step: From Starter Plot or Flock to Growth</h3>
+                        <p class="guide-summary">A phased approach to growing from a manageable starter plot or flock into a larger agribusiness without losing control of quality or cash flow.</p>
+                        <div class="guide-full">
+                            <p>Scaling too fast before mastering daily routines and cash flow management is one of the fastest ways to strain a growing agribusiness.</p>
+                            <ul>
+                                <li><strong>Master a Manageable Start:</strong> Prove your management quality, feeding or watering schedule, and cost control on a realistic starter scale first.</li>
+                                <li><strong>Align With Market Channels:</strong> Understand who buys your produce or livestock, when demand peaks, and how to minimize spoilage or transport loss.</li>
+                                <li><strong>Expand in Phases:</strong> Scale up only after verifying consistent margins, clear records, and healthy cash reserves.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">3 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Unit Economics</span><span>Guide 09</span></div>
+                        <h3>Unit Economics & Break-Even Analysis in Agribusiness</h3>
+                        <p class="guide-summary">How to calculate exact cost per unit and know the minimum volume or price needed before starting a crop season or livestock batch.</p>
+                        <div class="guide-full">
+                            <p>Before planting a plot or stocking a poultry or livestock batch, clear unit economics show whether the numbers work realistically.</p>
+                            <ul>
+                                <li><strong>Total Cycle Cost:</strong> Add all direct inputs—seed, chicks or stock, feed, fertilizer, water/irrigation, vaccines, labor, and transport—plus routine maintenance.</li>
+                                <li><strong>Cost per Unit:</strong> Divide total cycle cost by expected salable units such as kilograms, bags, egg trays, or finished animals/birds.</li>
+                                <li><strong>Break-Even Point:</strong> Knowing your break-even floor helps you set realistic pricing, protect margins, and spot cost leaks early.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Reinvestment</span><span>Guide 10</span></div>
+                        <h3>Reinvestment Discipline: Growing Capital Without Over-Borrowing</h3>
+                        <p class="guide-summary">Practical rules for separating profit from working capital, reinvesting steadily, and avoiding debt terms that strain production cycles.</p>
+                        <div class="guide-full">
+                            <p>Borrowing can support growth when timed well, but expensive or mismatched debt can pressure cash flow before crops or livestock are ready to sell.</p>
+                            <ul>
+                                <li><strong>Separate Capital & Profit:</strong> Recover your full working capital and cycle expenses before treating surplus funds as net profit.</li>
+                                <li><strong>Follow a Reinvestment Rule:</strong> Direct a steady share of net profit back into the next cycle to strengthen operations and scale safely.</li>
+                                <li><strong>Match Financing to Cycle Length & Keep Reserves:</strong> Align repayment schedules with realistic sales timing and build a small reserve for price or weather shifts.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Value & Pricing</span><span>Guide 11</span></div>
+                        <h3>Value Addition & Pricing Power: Moving Beyond Raw Sales</h3>
+                        <p class="guide-summary">How smart grading, packaging, handling, and buyer relationships help protect income during peak supply periods.</p>
+                        <div class="guide-full">
+                            <p>Selling raw output all at once during peak harvest or supply often squeezes margins; disciplined value addition and pricing build stronger returns.</p>
+                            <ul>
+                                <li><strong>Test Value Addition Costs First:</strong> Compare extra cost and labor for sorting, grading, drying, milling, or packaging against the price lift buyers actually pay.</li>
+                                <li><strong>Price on Cost & Market Reality:</strong> Base prices on verified unit costs, handling losses, and target margins rather than guessing or copying blindly.</li>
+                                <li><strong>Build Repeat Buyer Trust:</strong> Consistent quality, cleanliness, and honest weights or counts turn one-off buyers into dependable partners.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Risk Management</span><span>Guide 12</span></div>
+                        <h3>Risk Management in Crops, Livestock & Agribusiness Finance</h3>
+                        <p class="guide-summary">Identifying production, market, and cash risks early so practical routines reduce losses before problems escalate.</p>
+                        <div class="guide-full">
+                            <p>Every farming and livestock venture faces uncertainties; structured risk management keeps small setbacks from becoming major losses.</p>
+                            <ul>
+                                <li><strong>Production Risks:</strong> Manage irregular rainfall, water stress, soil depletion, and disease through timely water/soil care, biosecurity, and routine scouting.</li>
+                                <li><strong>Market Risks:</strong> Reduce peak-season price shocks by planning production timing, lining up buyers early, and cutting post-harvest spoilage.</li>
+                                <li><strong>Financial Risks:</strong> Guard against unplanned cash withdrawals, risky credit sales, and thin reserves with clear rules and regular reviews.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="livestock">
+                    <div>
+                        <div class="guide-meta"><span>Synergy & Growth</span><span>Guide 13</span></div>
+                        <h3>Multi-Enterprise Synergy: Combining Crops, Poultry/Livestock & Finance</h3>
+                        <p class="guide-summary">How pairing complementary farm and livestock activities with clear financial tracking smooths income and strengthens resilience.</p>
+                        <div class="guide-full">
+                            <p>Running complementary enterprises—such as crop production alongside poultry or livestock—under disciplined financial management can stabilize income across the year.</p>
+                            <ul>
+                                <li><strong>Smoother Cash Flow:</strong> Different production timelines help balance cash inflows and outflows instead of waiting on a single seasonal harvest.</li>
+                                <li><strong>Better Resource Use:</strong> Thoughtful planning makes practical use of land, water, labor, and capital across complementary activities.</li>
+                                <li><strong>Separate Tracking, Unified View:</strong> Track costs and returns per enterprise so you see which activity performs best while managing overall capital wisely.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Irrigation & Soil</span><span>Guide 14</span></div>
+                        <h3>Drip & Scheduled Irrigation: Cutting Pumping Costs & Water Waste</h3>
+                        <p class="guide-summary">How targeted watering schedules and leak checks lower fuel or electricity bills while keeping root zones healthy.</p>
+                        <div class="guide-full">
+                            <p>Unplanned watering wastes energy, leaches nutrients, and encourages fungal stress—especially in vegetable and horticultural plots.</p>
+                            <ul>
+                                <li><strong>Check Lines & Fittings Weekly:</strong> Fix leaks, clogged emitters, or broken valves promptly so water reaches target roots evenly.</li>
+                                <li><strong>Water Early or Late:</strong> Irrigating in cooler hours reduces evaporation loss and improves water-use efficiency.</li>
+                                <li><strong>Track Cost per Irrigation Cycle:</strong> Log fuel, power, or water fees per week so you know true irrigation cost in your crop budget.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="livestock">
+                    <div>
+                        <div class="guide-meta"><span>Feed & Nutrition</span><span>Guide 15</span></div>
+                        <h3>Controlling Feed Waste & Improving Feed Conversion in Poultry and Livestock</h3>
+                        <p class="guide-summary">Practical feeder setup, storage hygiene, and growth checks that prevent feed from turning into silent profit loss.</p>
+                        <div class="guide-full">
+                            <p>Feed is often the single largest recurring expense in livestock and poultry; small losses on the floor add up fast over a full cycle.</p>
+                            <ul>
+                                <li><strong>Adjust Feeder Height & Fill Level:</strong> Keep feeders at proper height and avoid overfilling so birds or animals cannot scoop feed onto the floor.</li>
+                                <li><strong>Store Feed Dry & Off the Ground:</strong> Protect bags from dampness, pests, and mold, which spoil nutrition and harm animal health.</li>
+                                <li><strong>Monitor Growth vs. Feed Used:</strong> Compare feed consumed against weight gain or egg/milk output to spot health or quality issues early.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Seed & Nursery</span><span>Guide 16</span></div>
+                        <h3>Strong Nursery Management & Transplanting for Higher Survival</h3>
+                        <p class="guide-summary">Starting crops with healthy seedlings, clean nursery beds, and careful transplanting to reduce early field gaps.</p>
+                        <div class="guide-full">
+                            <p>Weak or pest-damaged seedlings create uneven stands, extra replanting costs, and delayed harvests across the whole plot.</p>
+                            <ul>
+                                <li><strong>Prepare Clean, Well-Drained Nursery Media:</strong> Use healthy seed sources and balanced moisture so seedlings emerge uniformly without damping-off.</li>
+                                <li><strong>Harden Seedlings Before Transplanting:</strong> Gradually reduce excessive shade and adjust watering a few days before moving seedlings to the main field.</li>
+                                <li><strong>Transplant at the Right Stage & Time:</strong> Avoid midday heat stress and water immediately after transplanting for strong root establishment.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">3 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Credit & Sales</span><span>Guide 17</span></div>
+                        <h3>Managing Credit Sales & Buyer Payments Without Hurting Cash Flow</h3>
+                        <p class="guide-summary">Clear rules for credit sales, invoicing, and follow-ups so unpaid receivables do not stall your next farming or livestock cycle.</p>
+                        <div class="guide-full">
+                            <p>Selling on credit can help move stock faster, but informal or overdue credit often leaves farmers short of cash for feed, inputs, or payroll.</p>
+                            <ul>
+                                <li><strong>Set Clear Credit Limits & Due Dates:</strong> Agree on exact payment dates and amounts upfront rather than leaving repayment open-ended.</li>
+                                <li><strong>Keep a Dedicated Receivables Log:</strong> Record buyer name, contact, quantity/value, delivery date, and due date so nothing is forgotten.</li>
+                                <li><strong>Prioritize Cash Sales for Core Cycles:</strong> Keep enough immediate cash sales to cover essential recurring inputs without scrambling for emergency loans.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="livestock">
+                    <div>
+                        <div class="guide-meta"><span>Batch Transition</span><span>Guide 18</span></div>
+                        <h3>Cleanout, Rest & Preparation Between Livestock and Poultry Batches</h3>
+                        <p class="guide-summary">Why thorough cleaning, downtime, and equipment prep between batches protect new stock from lingering pathogens.</p>
+                        <div class="guide-full">
+                            <p>Rushing a new batch into a house or pen immediately after sales often carries disease risk from the previous cycle into the next.</p>
+                            <ul>
+                                <li><strong>Remove Old Litter & Debris Completely:</strong> Clear out leftover feed, droppings, and bedding before washing and disinfecting surfaces.</li>
+                                <li><strong>Inspect Repairs & Water Lines:</strong> Repair roofs, doors, nets, drinkers, and feeders while the space is empty and accessible.</li>
+                                <li><strong>Allow Proper Downtime Before Arrival:</strong> Give the facility time to dry and air out, and pre-warm or prep bedding before new stock arrives.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">3 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="crop">
+                    <div>
+                        <div class="guide-meta"><span>Soil Fertility</span><span>Guide 19</span></div>
+                        <h3>Balanced Soil Nutrition & Mulching for Resilient Crop Yields</h3>
+                        <p class="guide-summary">Combining organic mulching with timely nutrient application to conserve soil moisture, suppress weeds, and support steady crop growth.</p>
+                        <div class="guide-full">
+                            <p>Bare, nutrient-depleted soil loses moisture rapidly under sun and wind, forcing higher irrigation and input costs during critical growth stages.</p>
+                            <ul>
+                                <li><strong>Apply Mulch Around Root Zones:</strong> Organic mulch or residue cover buffers soil temperature, slows evaporation, and reduces early weed competition.</li>
+                                <li><strong>Time Nutrient Splits Carefully:</strong> Match basal and top-dress applications to crop demand and moisture availability rather than over-applying at once.</li>
+                                <li><strong>Rotate Crops Across Seasons:</strong> Rotating plant families helps disrupt recurring soil pests and supports balanced soil health over time.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+
+                <article class="guide-card" data-category="finance">
+                    <div>
+                        <div class="guide-meta"><span>Financial Review</span><span>Guide 20</span></div>
+                        <h3>End-of-Cycle Profit Audits: Turning Lessons into Next-Cycle Gains</h3>
+                        <p class="guide-summary">A simple post-harvest or post-batch financial review routine that compares planned budgets against actual results to sharpen future decisions.</p>
+                        <div class="guide-full">
+                            <p>Closing a crop season or livestock batch without reviewing actual costs versus revenue repeats preventable mistakes in the next cycle.</p>
+                            <ul>
+                                <li><strong>Compare Budget vs. Actual Spend:</strong> Check which line items—such as feed, irrigation, labor, or transport—exceeded estimates and why.</li>
+                                <li><strong>Calculate True Net Surplus:</strong> Subtract all direct cycle costs, handling losses, and agreed reserves from collected sales revenue.</li>
+                                <li><strong>Lock In Two Concrete Adjustments:</strong> Choose one cost-control improvement and one market or timing adjustment for the upcoming cycle.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="guide-actions">
+                        <button type="button" class="btn btn-ghost btn-sm toggle-guide" aria-expanded="false">Read Full Guide</button>
+                        <span class="read-time">4 min read</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUDGET EXAMPLES, CALCULATOR & GLOSSARY -->
+    <section class="toolbox" id="toolbox">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label">Practical Tools</span>
+                <h2 class="section-title">Budget Templates & AgroFinance Glossary</h2>
+                <p class="section-subtitle">Illustrative structure templates showing how to organize crop/irrigation and livestock/poultry budgets, a quick unit-cost check, and key finance terms.</p>
+            </div>
+
+            <div class="toolbox-tabs" role="tablist" aria-label="Switch between budget examples and glossary">
+                <button type="button" class="btn btn-ghost btn-sm active-tab" data-tab="budgets">Practical Budget Templates</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-tab="glossary">AgroFinance Glossary (9 Terms)</button>
+            </div>
+
+            <div class="toolbox-panel active-panel" id="panel-budgets">
+                <div class="budget-grid">
+                    <div class="budget-card">
+                        <h3>1. Crop & Irrigation Cycle Budget Structure</h3>
+                        <span class="sub">Illustrative Line-Item Framework (Replace with Local Prices)</span>
+                        <table class="budget-table">
+                            <thead>
+                                <tr><th>Budget Category</th><th>Role in Cycle</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Land Prep, Seeds & Inputs</td><td>Establishment</td></tr>
+                                <tr><td>Water / Irrigation & Soil Care</td><td>Moisture & fertility</td></tr>
+                                <tr><td>Crop Protection & Field Labor</td><td>Scouting & care</td></tr>
+                                <tr><td>Harvesting, Grading & Transport</td><td>Loss control</td></tr>
+                                <tr><td>Buffer & Reinvestment Share</td><td>Risk & next cycle</td></tr>
+                            </tbody>
+                        </table>
+                        <p class="budget-note"><strong>How to use it:</strong> Estimate total cycle cost first, divide by expected marketable yield (bags/kg) to get cost per unit, and compare against realistic selling price before planting.</p>
+                    </div>
+
+                    <div class="budget-card">
+                        <h3>2. Poultry / Livestock Batch Budget Structure</h3>
+                        <span class="sub">Illustrative Line-Item Framework (Replace with Local Prices)</span>
+                        <table class="budget-table">
+                            <thead>
+                                <tr><th>Budget Category</th><th>Role in Batch</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Starter Stock (Chicks / Animals)</td><td>Biological capital</td></tr>
+                                <tr><td>Stage-Appropriate Feed / Fodder</td><td>Main variable cost</td></tr>
+                                <tr><td>Biosecurity, Vaccines & Health</td><td>Disease prevention</td></tr>
+                                <tr><td>Shelter, Water & Daily Labor</td><td>Daily routines</td></tr>
+                                <tr><td>Buffer & Reinvestment Share</td><td>Cushion & growth</td></tr>
+                            </tbody>
+                        </table>
+                        <p class="budget-note"><strong>How to use it:</strong> Track feed and health costs per batch carefully so you know your exact break-even price per bird, tray, or animal before sale.</p>
+                    </div>
+                </div>
+
+                <div class="calc-card" id="calculatorCard">
+                    <div class="calc-card-top">
+                        <h3>Quick Unit Cost & Break-Even Check</h3>
+                        <span class="calc-scenario-tag" id="calcScenarioTag">Custom Scenario</span>
+                    </div>
+                    <p>Enter any numbers (without currency symbols) or load any Case Study above to check cost per unit, break-even price, and estimated gross surplus.</p>
+                    <div class="calc-inputs">
+                        <div class="calc-field">
+                            <label for="totalCost">Total Cycle Cost</label>
+                            <input type="number" id="totalCost" value="1000000" min="0" step="1000">
+                        </div>
+                        <div class="calc-field">
+                            <label for="totalUnits">Expected Salable Units (e.g. bags, kg, birds)</label>
+                            <input type="number" id="totalUnits" value="200" min="1" step="1">
+                        </div>
+                        <div class="calc-field">
+                            <label for="targetPrice">Target Selling Price per Unit</label>
+                            <input type="number" id="targetPrice" value="6500" min="0" step="100">
+                        </div>
+                    </div>
+                    <div class="calc-results">
+                        <div class="calc-result-box">
+                            <span>Break-Even Cost / Unit</span>
+                            <strong id="outUnitCost">5,000</strong>
+                        </div>
+                        <div class="calc-result-box">
+                            <span>Projected Revenue</span>
+                            <strong id="outRevenue">1,300,000</strong>
+                        </div>
+                        <div class="calc-result-box">
+                            <span>Gross Surplus Over Cost</span>
+                            <strong id="outSurplus">+300,000</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="toolbox-panel" id="panel-glossary">
+                <div class="glossary-grid">
+                    <div class="glossary-card"><h4>Working Capital</h4><p>Day-to-day funds needed to run a crop season or livestock batch—covering feed, fertilizer, irrigation, labor, and transport until sales are collected.</p></div>
+                    <div class="glossary-card"><h4>Unit Cost</h4><p>Total production cost divided by the number of salable units (such as per kg, bag, tray, or finished bird/animal) so you know true cost per item.</p></div>
+                    <div class="glossary-card"><h4>Break-Even Point</h4><p>The minimum sales volume or price required for revenue to equal total costs—meaning zero loss and zero profit before net gain begins.</p></div>
+                    <div class="glossary-card"><h4>Cash Flow Timing</h4><p>When cash actually leaves your hands (expenses) versus when cash arrives from buyers (sales)—crucial even when a project looks profitable on paper.</p></div>
+                    <div class="glossary-card"><h4>Reinvestment Rate</h4><p>The portion of net profit kept inside the venture to fund the next cycle, improve inputs, or expand safely instead of spending all surplus.</p></div>
+                    <div class="glossary-card"><h4>Post-Harvest / Handling Loss</h4><p>Crop spoilage, bruising, moisture damage, or livestock/egg losses between harvesting/production and final sale that reduce sellable value.</p></div>
+                    <div class="glossary-card"><h4>Biosecurity</h4><p>Practical hygiene, quarantine, visitor/equipment control, and health routines that prevent diseases from entering or spreading in livestock and poultry.</p></div>
+                    <div class="glossary-card"><h4>Value Addition</h4><p>Sorting, grading, cleaning, drying, milling, or proper packaging that increases product appeal, reduces waste, and supports stronger pricing.</p></div>
+                    <div class="glossary-card"><h4>Contingency Reserve</h4><p>A dedicated cash buffer set aside to absorb unexpected delays, input price shifts, weather/health setbacks, or slower buyer payments.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASSWORD-PROTECTED POST WRITER -->
+    <section class="post-writer-section" id="post-writer">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label">Author Studio</span>
+                <h2 class="section-title">Password-Protected Post Writer</h2>
+                <p class="section-subtitle">Unlock the editor with your admin passcode to write a new field guide, preview it live on the page, or copy its HTML snippet.</p>
+            </div>
+
+            <div class="writer-box">
+                <div class="lock-panel" id="lockPanel">
+                    <p>Enter admin passcode to unlock the post writer.</p>
+                    <div class="lock-row">
+                        <input type="password" id="writerPassInput" placeholder="Enter admin passcode" aria-label="Post writer passcode" autocomplete="off">
+                        <button type="button" class="btn btn-primary btn-sm" id="unlockWriterBtn">Unlock Editor</button>
+                    </div>
+                    <div class="status-msg" id="lockStatus" role="status" aria-live="polite"></div>
+                </div>
+
+                <div class="writer-editor" id="writerEditor">
+                    <div class="writer-top-bar">
+                        <span class="badge"><span class="dot"></span> Editor Unlocked</span>
+                        <button type="button" class="btn btn-ghost btn-sm" id="lockWriterBtn">Lock Editor</button>
+                    </div>
+
+                    <form id="newPostForm">
+                        <div class="writer-grid">
+                            <div class="writer-field">
+                                <label for="postCategory">Topic Filter</label>
+                                <select id="postCategory">
+                                    <option value="finance">Finance & Agribusiness</option>
+                                    <option value="crop">Crop & Water</option>
+                                    <option value="livestock">Livestock & Poultry</option>
+                                </select>
+                            </div>
+                            <div class="writer-field">
+                                <label for="postTag">Badge Label</label>
+                                <input type="text" id="postTag" value="Field Note" required>
+                            </div>
+                        </div>
+
+                        <div class="writer-grid">
+                            <div class="writer-field">
+                                <label for="postTitle">Post Title</label>
+                                <input type="text" id="postTitle" placeholder="e.g., Drip Irrigation Cost Check for Tomatoes" required>
+                            </div>
+                            <div class="writer-field">
+                                <label for="postReadTime">Read Time</label>
+                                <input type="text" id="postReadTime" value="4 min read" required>
+                            </div>
+                        </div>
+
+                        <div class="writer-field">
+                            <label for="postSummary">Short Summary</label>
+                            <textarea id="postSummary" style="min-height: 75px;" placeholder="Brief summary shown on the card..." required></textarea>
+                        </div>
+
+                        <div class="writer-field">
+                            <label for="postBody">Full Article Body (use one bullet point per line)</label>
+                            <textarea id="postBody" placeholder="Write practical steps or points, one per line..." required></textarea>
+                        </div>
+
+                        <div class="writer-actions">
+                            <button type="submit" class="btn btn-primary btn-sm">Publish to Guides</button>
+                            <button type="button" class="btn btn-ghost btn-sm" id="generateHtmlBtn">Generate HTML Code</button>
+                            <button type="button" class="btn btn-ghost btn-sm" id="clearCustomPostsBtn">Clear Saved Custom Posts</button>
+                        </div>
+                        <div class="status-msg" id="writerStatus" role="status" aria-live="polite"></div>
+                    </form>
+
+                    <div class="code-export-box" id="codeExportBox">
+                        <label style="display:block;font-size:0.83rem;font-weight:700;margin-bottom:6px;">Copy &amp; paste this &lt;article&gt; inside #guidesGrid to make it permanent in HTML:</label>
+                        <textarea id="exportedHtmlOutput" readonly></textarea>
+                        <button type="button" class="btn btn-primary btn-sm" id="copyExportBtn">Copy HTML Snippet</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOWCASE -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="showcase-grid">
+                <div class="showcase-content">
+                    <span class="section-label">Our Approach</span>
+                    <h2 class="section-title">Our Vision & Approach</h2>
+                    <p>Integrating hands-on agricultural execution, healthy livestock management, and financial discipline so ventures grow steadily over time.</p>
+                    <ul class="showcase-list">
+                        <li><div class="check">&#10003;</div><span>Modern crop and irrigation practices focused on efficient water use, soil care, and dependable yields.</span></li>
+                        <li><div class="check">&#10003;</div><span>Practical livestock and poultry management designed for healthy growth, disease prevention, and steady output.</span></li>
+                        <li><div class="check">&#10003;</div><span>Agribusiness planning that connects production directly to real market demand and value addition.</span></li>
+                        <li><div class="check">&#10003;</div><span>Smart financial discipline—tracking costs, managing cash flow, and reinvesting for long-term wealth.</span></li>
+                    </ul>
+                    <button type="button" class="btn btn-ai open-ai-modal">✨ Ask AgroFinance AI Helper</button>
+                </div>
+                <div class="showcase-box">
+                    <h3>Integrated Growth Framework</h3>
+                    <p>Every farming cycle or livestock batch is stronger when paired with clear budgeting, record keeping, and reinvestment discipline.</p>
+                    <div class="mini-stat">
+                        <div><strong>Crops & Water</strong><span>Soil care & smart irrigation</span></div>
+                        <div><strong>Livestock</strong><span>Poultry & animal husbandry</span></div>
+                        <div><strong>Market Focus</strong><span>Practical agribusiness value</span></div>
+                        <div><strong>Finance</strong><span>Cash flow & reinvestment</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container text-center">
+            <span class="section-label">How It Works</span>
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">A simple three-step approach connecting smart planning, daily execution, and financial growth in agribusiness.</p>
+            <div class="steps-grid">
+                <div class="step-card"><div class="step-num">1</div><h3>Plan & Assess</h3><p>Identify your crop, livestock, or agribusiness goals, assess available land, water, and capital, and set clear targets.</p></div>
+                <div class="step-card"><div class="step-num">2</div><h3>Execute With Care</h3><p>Apply modern farming or livestock routines, keep accurate daily records, and manage costs and risks steadily.</p></div>
+                <div class="step-card"><div class="step-num">3</div><h3>Grow & Reinvest</h3><p>Turn harvests and livestock output into steady income, track financial returns, and reinvest for long-term growth.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics">
+        <div class="container">
+            <div class="metrics-grid">
+                <div class="metric"><div class="value">3</div><div class="label">Core Focus Pillars</div></div>
+                <div class="metric"><div class="value">6</div><div class="label">Real-World Case Studies</div></div>
+                <div class="metric"><div class="value" id="metricGuidesCount">20</div><div class="label">Practical Field Guides</div></div>
+                <div class="metric"><div class="value">24/7</div><div class="label">AI Assistant Access</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container text-center">
+            <span class="section-label">FAQ</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Clear answers on crop farming, livestock keeping, agribusiness planning, and financial discipline.</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">What is Hamic AgroFinance focused on?<span class="arrow">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">It focuses on connecting modern crop farming, livestock and poultry keeping, agribusiness planning, and practical financial management for sustainable growth.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">How do I use the Case Studies and Calculator together?<span class="arrow">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">Click "Load into Calculator" on any Case Study across Crops, Livestock, or Finance to load its cycle cost, output, and price directly into the Unit Cost & Break-Even Calculator, then adjust the numbers to match your own farm.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">How does the AgroFinance AI link help visitors?<span class="arrow">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">Clicking any "Ask AgroFinance AI" button opens a quick assistant launcher where you can pick a ready-made farming/budgeting question or type your own and launch Gemini or ChatGPT immediately.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">How can I get in touch or explore further?<span class="arrow">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">You can reach out directly via hamisi2005joseph@gmail.com or WhatsApp (+255660662526) or use the contact section on this page to share ideas and collaborate.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="cta">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Build Sustainable Agribusiness & Wealth</h2>
+                <p>Connect modern farming, livestock care, and smart financial planning into a practical path forward.</p>
+                <div class="cta-actions">
+                    <button type="button" class="btn btn-ai open-ai-modal">✨ Ask AgroFinance AI</button>
+                    <a href="https://wa.me/255660662526" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp +255660662526</a>
+                    <a href="mailto:hamisi2005joseph@gmail.com" class="btn btn-primary">Email hamisi2005joseph@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:52px;">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Connect with Hamic AgroFinance on crop farming, livestock keeping, and smart finance.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Reach out for agribusiness collaborations, crop and livestock discussions, financial planning ideas, or general inquiries.</p>
+                    <div class="contact-detail">
+                        <div class="icon-box">&#9993;</div>
+                        <div><div class="label">Email</div><div class="value">hamisi2005joseph@gmail.com</div></div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="icon-box">&#9742;</div>
+                        <div><div class="label">Phone / WhatsApp</div><div class="value">+255660662526</div></div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="icon-box">&#9872;</div>
+                        <div><div class="label">Location</div><div class="value">Morogoro / Dar es Salaam, Tanzania</div></div>
+                    </div>
+                    <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="https://wa.me/255660662526" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Start WhatsApp Chat</a>
+                        <button type="button" class="btn btn-ai btn-sm open-ai-modal">✨ Open AI Helper</button>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" name="name" maxlength="120" placeholder="Your full name" required></div>
+                        <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" maxlength="160" placeholder="you@example.com" required></div>
+                    </div>
+                    <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" maxlength="180" placeholder="Agribusiness, crops, livestock, or finance"></div>
+                    <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" maxlength="2000" placeholder="Write your message here..." required></textarea></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                    <div class="status-msg" id="contactStatus" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="name">Hamic AgroFinance</div>
+                    <p>Practical frameworks for modern crop farming, livestock keeping, agribusiness, and smart financial growth.</p>
+                    <p style="margin-top: 10px; color: #fde68a; font-weight: 600;">hamisi2005joseph@gmail.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="#features">Features</a>
+                    <a href="#case-studies">Case Studies</a>
+                    <a href="#guides">Field Guides</a>
+                    <a href="#toolbox">Budget & Glossary</a>
+                    <a href="#post-writer">Post Writer</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect & AI</h4>
+                    <button type="button" class="footer-ai-btn open-ai-modal">✨ Ask AgroFinance AI</button>
+                    <a href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">Open Google Gemini AI</a>
+                    <a href="https://wa.me/255660662526" target="_blank" rel="noopener noreferrer">WhatsApp (+255660662526)</a>
+                    <a href="mailto:hamisi2005joseph@gmail.com">hamisi2005joseph@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hamic AgroFinance. All rights reserved.</p>
+                <span>Smart Farming · Livestock · Finance</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING AI BUTTON -->
+    <button type="button" class="floating-ai-btn open-ai-modal" aria-label="Open AgroFinance AI Assistant">
+        <span>✨</span>
+        <span>Ask AI Assistant</span>
+    </button>
+
+    <!-- AI ASSISTANT LAUNCHER MODAL -->
+    <div class="ai-modal-backdrop" id="aiModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="aiModalTitle">
+        <div class="ai-modal">
+            <div class="ai-modal-top">
+                <h3 id="aiModalTitle">✨ Hamic AgroFinance AI Assistant</h3>
+                <button type="button" class="ai-close-btn" id="closeAiModalBtn" aria-label="Close AI assistant">&times;</button>
+            </div>
+            <p>Choose a quick topic below or write your question in English or Swahili, then launch an AI assistant with your question ready:</p>
+
+            <div class="ai-prompt-chips">
+                <button type="button" class="ai-chip" data-prompt="Help me build a complete 1-acre drip irrigation crop budget in TZS including break-even price per kg.">🌱 Crop & Irrigation Budget</button>
+                <button type="button" class="ai-chip" data-prompt="Create a 6-week feeding, vaccination, and biosecurity checklist for 500 broiler chickens with cost-control tips.">🐔 Poultry Batch Plan</button>
+                <button type="button" class="ai-chip" data-prompt="How should I divide agribusiness net profit between working capital, contingency reserve, and reinvestment?">💰 Profit & Cash Flow</button>
+                <button type="button" class="ai-chip" data-prompt="Nisaidie kupanga bajeti ya kilimo au ufugaji wa kuku na kukokotoa gharama kwa kila kipimo (unit cost) kwa Kiswahili.">🇹🇿 Uliza kwa Kiswahili</button>
+            </div>
+
+            <textarea id="aiCustomQuestion" class="ai-question-box" placeholder="Type your farming, livestock, irrigation, or agribusiness finance question here...">Help me plan a profitable crop or poultry budget, calculate break-even unit cost, and manage cash flow step by step.</textarea>
+
+            <div class="ai-links-row">
+                <a id="launchGeminiLink" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer" class="btn btn-ai btn-sm">Open in Google Gemini</a>
+                <a id="launchChatGptLink" href="https://chatgpt.com/?q=Help%20me%20plan%20a%20profitable%20agribusiness%20budget" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Open in ChatGPT</a>
+            </div>
+            <div class="status-msg status-ok" id="aiCopyStatus" style="text-align:center;"></div>
+        </div>
+    </div>
+
+    <script>
+        'use strict';
+
+        const BASE_GUIDES_COUNT = 20;
+        const ALLOWED_CATEGORIES = new Set(['finance', 'crop', 'livestock']);
+
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+        mobileToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+        navLinks.querySelectorAll('a, button').forEach(el => el.addEventListener('click', () => navLinks.classList.remove('open')));
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const selector = this.getAttribute('href');
+                if (selector && selector.length > 1) {
+                    const t = document.querySelector(selector);
+                    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+                }
+            });
+        });
+
+        /* Case Study Category Filter */
+        const caseFilterButtons = document.querySelectorAll('.case-filters [data-case-filter]');
+        caseFilterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                caseFilterButtons.forEach(b => b.classList.remove('active-case-filter'));
+                btn.classList.add('active-case-filter');
+                const filter = btn.getAttribute('data-case-filter');
+                document.querySelectorAll('.case-card[data-case-category]').forEach(card => {
+                    const match = filter === 'all' || card.getAttribute('data-case-category') === filter;
+                    card.classList.toggle('hidden-case', !match);
+                });
+            });
+        });
+
+        /* FAQ Accordion */
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const answer = item.querySelector('.faq-answer');
+                const wasOpen = item.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-answer').style.maxHeight = null;
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                if (!wasOpen) {
+                    item.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    btn.setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        /* Field Guides Toggle & Search/Filter */
+        function attachToggleListener(btn) {
+            btn.addEventListener('click', () => {
+                const card = btn.closest('.guide-card');
+                const isOpen = card.classList.toggle('open');
+                btn.setAttribute('aria-expanded', String(isOpen));
+                btn.textContent = isOpen ? 'Hide Full Guide' : 'Read Full Guide';
+            });
+        }
+        document.querySelectorAll('.toggle-guide').forEach(attachToggleListener);
+
+        const guideSearchInput = document.getElementById('guideSearchInput');
+        const filterButtons = document.querySelectorAll('.guide-filters [data-filter]');
+
+        function ensureEmptyMessage(visibleCount) {
+            const guidesGrid = document.getElementById('guidesGrid');
+            let emptyMsg = document.getElementById('emptyGuidesMsg');
+            if (visibleCount === 0) {
+                if (!emptyMsg) {
+                    emptyMsg = document.createElement('div');
+                    emptyMsg.id = 'emptyGuidesMsg';
+                    emptyMsg.className = 'empty-guides-msg';
+                    emptyMsg.textContent = 'No matching field guides found. Try another keyword or reset the filter.';
+                    guidesGrid.appendChild(emptyMsg);
+                }
+            } else if (emptyMsg) {
+                emptyMsg.remove();
+            }
+        }
+
+        function applyActiveFilter() {
+            const activeBtn = document.querySelector('.guide-filters .active-filter');
+            const filter = activeBtn ? activeBtn.getAttribute('data-filter') : 'all';
+            const query = (guideSearchInput ? guideSearchInput.value : '').trim().toLowerCase();
+
+            let visibleCount = 0;
+            document.querySelectorAll('.guide-card[data-category]').forEach(card => {
+                const categoryMatch = filter === 'all' || card.getAttribute('data-category') === filter;
+                const textMatch = !query || card.textContent.toLowerCase().includes(query);
+                const match = categoryMatch && textMatch;
+                card.classList.toggle('hidden-guide', !match);
+                if (match) visibleCount += 1;
+            });
+
+            ensureEmptyMessage(visibleCount);
+        }
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active-filter'));
+                btn.classList.add('active-filter');
+                applyActiveFilter();
+            });
+        });
+
+        if (guideSearchInput) {
+            guideSearchInput.addEventListener('input', applyActiveFilter);
+        }
+
+        /* Toolbox Tabs & Calculator */
+        const tabButtons = document.querySelectorAll('.toolbox-tabs [data-tab]');
+        const tabPanels = document.querySelectorAll('.toolbox-panel');
+        function activateToolboxTab(tabName) {
+            const targetId = 'panel-' + tabName;
+            tabButtons.forEach(b => b.classList.toggle('active-tab', b.getAttribute('data-tab') === tabName));
+            tabPanels.forEach(panel => panel.classList.toggle('active-panel', panel.id === targetId));
+        }
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => activateToolboxTab(btn.getAttribute('data-tab')));
+        });
+
+        const costInput = document.getElementById('totalCost');
+        const unitsInput = document.getElementById('totalUnits');
+        const priceInput = document.getElementById('targetPrice');
+        const outUnitCost = document.getElementById('outUnitCost');
+        const outRevenue = document.getElementById('outRevenue');
+        const outSurplus = document.getElementById('outSurplus');
+        const calcScenarioTag = document.getElementById('calcScenarioTag');
+
+        function updateCalculator() {
+            const cost = Math.max(0, Number(costInput.value) || 0);
+            const units = Math.max(1, Number(unitsInput.value) || 1);
+            const price = Math.max(0, Number(priceInput.value) || 0);
+
+            const unitCost = cost / units;
+            const revenue = units * price;
+            const surplus = revenue - cost;
+
+            outUnitCost.textContent = unitCost.toLocaleString(undefined, { maximumFractionDigits: 2 });
+            outRevenue.textContent = revenue.toLocaleString(undefined, { maximumFractionDigits: 2 });
+            outSurplus.textContent = (surplus >= 0 ? '+' : '') + surplus.toLocaleString(undefined, { maximumFractionDigits: 2 });
+            outSurplus.style.color = surplus >= 0 ? 'var(--forest)' : '#b91c1c';
+        }
+        [costInput, unitsInput, priceInput].forEach(input => {
+            input.addEventListener('input', () => {
+                if (calcScenarioTag) calcScenarioTag.textContent = 'Custom Scenario';
+                updateCalculator();
+            });
+        });
+        updateCalculator();
+
+        /* Load Case Study Numbers into Calculator */
+        document.querySelectorAll('.load-case-calc').forEach(btn => {
+            btn.addEventListener('click', () => {
+                activateToolboxTab('budgets');
+                costInput.value = btn.getAttribute('data-cost') || '1000000';
+                unitsInput.value = btn.getAttribute('data-units') || '200';
+                priceInput.value = btn.getAttribute('data-price') || '6500';
+                if (calcScenarioTag) {
+                    calcScenarioTag.textContent = 'Loaded: ' + (btn.getAttribute('data-label') || 'Case Study');
+                }
+                updateCalculator();
+                const calcCard = document.getElementById('calculatorCard');
+                if (calcCard) calcCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        });
+
+        /* AI Assistant Modal Logic */
+        const aiModalBackdrop = document.getElementById('aiModalBackdrop');
+        const closeAiModalBtn = document.getElementById('closeAiModalBtn');
+        const aiCustomQuestion = document.getElementById('aiCustomQuestion');
+        const launchGeminiLink = document.getElementById('launchGeminiLink');
+        const launchChatGptLink = document.getElementById('launchChatGptLink');
+        const aiCopyStatus = document.getElementById('aiCopyStatus');
+
+        function syncAiLinks() {
+            const promptText = (aiCustomQuestion.value || '').trim() || 'Help me plan a profitable agribusiness budget';
+            const encoded = encodeURIComponent(promptText);
+            launchChatGptLink.href = 'https://chatgpt.com/?q=' + encoded;
+            launchGeminiLink.href = 'https://gemini.google.com/app';
+        }
+
+        document.querySelectorAll('.open-ai-modal').forEach(btn => {
+            btn.addEventListener('click', () => {
+                syncAiLinks();
+                aiCopyStatus.textContent = '';
+                aiModalBackdrop.classList.add('open');
+                aiCustomQuestion.focus();
+            });
+        });
+
+        closeAiModalBtn.addEventListener('click', () => aiModalBackdrop.classList.remove('open'));
+        aiModalBackdrop.addEventListener('click', (e) => {
+            if (e.target === aiModalBackdrop) aiModalBackdrop.classList.remove('open');
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && aiModalBackdrop.classList.contains('open')) {
+                aiModalBackdrop.classList.remove('open');
+            }
+        });
+
+        document.querySelectorAll('.ai-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                aiCustomQuestion.value = chip.getAttribute('data-prompt') || '';
+                syncAiLinks();
+            });
+        });
+
+        aiCustomQuestion.addEventListener('input', syncAiLinks);
+
+        launchGeminiLink.addEventListener('click', async () => {
+            const promptText = (aiCustomQuestion.value || '').trim();
+            if (promptText && navigator.clipboard && navigator.clipboard.writeText) {
+                try {
+                    await navigator.clipboard.writeText(promptText);
+                    aiCopyStatus.textContent = 'Question copied to clipboard — paste it directly in Gemini!';
+                } catch (err) {
+                    aiCopyStatus.textContent = '';
+                }
+            }
+        });
+
+        /* Contact form feedback */
+        const contactForm = document.getElementById('contactForm');
+        const contactStatus = document.getElementById('contactStatus');
+        if (contactForm && contactStatus) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                contactStatus.textContent = 'Message prepared. You can also send directly via hamisi2005joseph@gmail.com or WhatsApp.';
+                contactStatus.className = 'status-msg status-ok';
+                contactForm.reset();
+            });
+        }
+
+        /* Password-Protected Post Writer */
+        const ADMIN_PASSCODE = 'Hamisi@2000';
+        const STORAGE_KEY = 'hamic_agrofinance_custom_posts_v2';
+        const MAX_FAILED_ATTEMPTS = 5;
+        const LOCKOUT_MS = 30000;
+
+        let failedAttempts = 0;
+        let lockoutUntil = 0;
+
+        const guidesGrid = document.getElementById('guidesGrid');
+        const allGuidesBtn = document.getElementById('allGuidesBtn');
+        const metricGuidesCount = document.getElementById('metricGuidesCount');
+
+        const lockPanel = document.getElementById('lockPanel');
+        const writerEditor = document.getElementById('writerEditor');
+        const writerPassInput = document.getElementById('writerPassInput');
+        const unlockWriterBtn = document.getElementById('unlockWriterBtn');
+        const lockWriterBtn = document.getElementById('lockWriterBtn');
+        const lockStatus = document.getElementById('lockStatus');
+
+        const newPostForm = document.getElementById('newPostForm');
+        const writerStatus = document.getElementById('writerStatus');
+        const generateHtmlBtn = document.getElementById('generateHtmlBtn');
+        const clearCustomPostsBtn = document.getElementById('clearCustomPostsBtn');
+        const codeExportBox = document.getElementById('codeExportBox');
+        const exportedHtmlOutput = document.getElementById('exportedHtmlOutput');
+        const copyExportBtn = document.getElementById('copyExportBtn');
+
+        function sanitizeText(value, maxLen) {
+            return String(value || '').trim().slice(0, maxLen || 500);
+        }
+
+        function buildArticleElement(post, guideNumberLabel) {
+            const safeCategory = ALLOWED_CATEGORIES.has(post.category) ? post.category : 'finance';
+            const safeTag = sanitizeText(post.tag, 60) || 'Field Note';
+            const safeTitle = sanitizeText(post.title, 180);
+            const safeSummary = sanitizeText(post.summary, 400);
+            const safeReadTime = sanitizeText(post.readTime, 40) || '4 min read';
+
+            const article = document.createElement('article');
+            article.className = 'guide-card custom-guide-card';
+            article.setAttribute('data-category', safeCategory);
+
+            const contentWrap = document.createElement('div');
+
+            const meta = document.createElement('div');
+            meta.className = 'guide-meta';
+            const tagSpan = document.createElement('span');
+            tagSpan.textContent = safeTag;
+            const numSpan = document.createElement('span');
+            numSpan.textContent = guideNumberLabel;
+            meta.append(tagSpan, numSpan);
+
+            const h3 = document.createElement('h3');
+            h3.textContent = safeTitle;
+
+            const summaryP = document.createElement('p');
+            summaryP.className = 'guide-summary';
+            summaryP.textContent = safeSummary;
+
+            const fullDiv = document.createElement('div');
+            fullDiv.className = 'guide-full';
+            const ul = document.createElement('ul');
+
+            const lines = Array.isArray(post.lines) ? post.lines : [];
+            lines
+                .map(line => sanitizeText(line, 500))
+                .filter(line => line.length > 0)
+                .forEach(line => {
+                    const li = document.createElement('li');
+                    li.textContent = line;
+                    ul.appendChild(li);
+                });
+
+            fullDiv.appendChild(ul);
+            contentWrap.append(meta, h3, summaryP, fullDiv);
+
+            const actionsDiv = document.createElement('div');
+            actionsDiv.className = 'guide-actions';
+
+            const toggleBtn = document.createElement('button');
+            toggleBtn.type = 'button';
+            toggleBtn.className = 'btn btn-ghost btn-sm toggle-guide';
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            toggleBtn.textContent = 'Read Full Guide';
+            attachToggleListener(toggleBtn);
+
+            const readSpan = document.createElement('span');
+            readSpan.className = 'read-time';
+            readSpan.textContent = safeReadTime;
+
+            actionsDiv.append(toggleBtn, readSpan);
+            article.append(contentWrap, actionsDiv);
+
+            return article;
+        }
+
+        function loadCustomPosts() {
+            document.querySelectorAll('.custom-guide-card').forEach(el => el.remove());
+            let saved = [];
+            try {
+                const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+                saved = Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                saved = [];
+            }
+
+            saved.forEach((post, idx) => {
+                if (!post || typeof post !== 'object') return;
+                const num = BASE_GUIDES_COUNT + 1 + idx;
+                const label = 'Guide ' + String(num).padStart(2, '0');
+                const el = buildArticleElement(post, label);
+                guidesGrid.appendChild(el);
+            });
+
+            const totalCount = BASE_GUIDES_COUNT + saved.length;
+            allGuidesBtn.textContent = `All Guides (${totalCount})`;
+            metricGuidesCount.textContent = String(totalCount);
+            applyActiveFilter();
+        }
+
+        unlockWriterBtn.addEventListener('click', () => {
+            const now = Date.now();
+            if (now < lockoutUntil) {
+                const secondsLeft = Math.ceil((lockoutUntil - now) / 1000);
+                lockStatus.textContent = `Too many failed attempts. Wait ${secondsLeft}s and try again.`;
+                lockStatus.className = 'status-msg status-err';
+                return;
+            }
+
+            if (writerPassInput.value === ADMIN_PASSCODE) {
+                failedAttempts = 0;
+                lockoutUntil = 0;
+                lockPanel.style.display = 'none';
+                writerEditor.classList.add('unlocked');
+                lockStatus.textContent = '';
+                writerPassInput.value = '';
+            } else {
+                failedAttempts += 1;
+                writerPassInput.value = '';
+                if (failedAttempts >= MAX_FAILED_ATTEMPTS) {
+                    lockoutUntil = Date.now() + LOCKOUT_MS;
+                    failedAttempts = 0;
+                    lockStatus.textContent = 'Too many failed attempts. Locked for 30 seconds.';
+                } else {
+                    lockStatus.textContent = 'Incorrect passcode. Try again.';
+                }
+                lockStatus.className = 'status-msg status-err';
+            }
+        });
+
+        writerPassInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                unlockWriterBtn.click();
+            }
+        });
+
+        lockWriterBtn.addEventListener('click', () => {
+            writerEditor.classList.remove('unlocked');
+            lockPanel.style.display = 'block';
+            codeExportBox.classList.remove('visible');
+            writerStatus.textContent = '';
+            writerPassInput.value = '';
+        });
+
+        function collectFormPost() {
+            return {
+                category: document.getElementById('postCategory').value,
+                tag: sanitizeText(document.getElementById('postTag').value, 60) || 'Field Note',
+                title: sanitizeText(document.getElementById('postTitle').value, 180),
+                readTime: sanitizeText(document.getElementById('postReadTime').value, 40) || '4 min read',
+                summary: sanitizeText(document.getElementById('postSummary').value, 400),
+                lines: document.getElementById('postBody').value.split(/\r?\n/).slice(0, 30)
+            };
+        }
+
+        newPostForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const post = collectFormPost();
+            if (!post.title || !post.summary || !post.lines.some(l => l.trim().length > 0)) {
+                writerStatus.textContent = 'Please fill in the title, summary, and at least one body line.';
+                writerStatus.className = 'status-msg status-err';
+                return;
+            }
+
+            let saved = [];
+            try {
+                const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+                saved = Array.isArray(parsed) ? parsed : [];
+            } catch (err) {
+                saved = [];
+            }
+            saved.push(post);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+            loadCustomPosts();
+            newPostForm.reset();
+            document.getElementById('postTag').value = 'Field Note';
+            document.getElementById('postReadTime').value = '4 min read';
+
+            writerStatus.textContent = 'Published to Field Guides in this browser.';
+            writerStatus.className = 'status-msg status-ok';
+        });
+
+        generateHtmlBtn.addEventListener('click', () => {
+            const post = collectFormPost();
+            if (!post.title || !post.summary) {
+                writerStatus.textContent = 'Enter at least a title and summary to generate HTML.';
+                writerStatus.className = 'status-msg status-err';
+                return;
+            }
+            const nextNum = BASE_GUIDES_COUNT + 1 + document.querySelectorAll('.custom-guide-card').length;
+            const label = 'Guide ' + String(nextNum).padStart(2, '0');
+            const tempEl = buildArticleElement(post, label);
+            tempEl.classList.remove('custom-guide-card');
+            exportedHtmlOutput.value = tempEl.outerHTML;
+            codeExportBox.classList.add('visible');
+            writerStatus.textContent = 'HTML snippet generated below.';
+            writerStatus.className = 'status-msg status-ok';
+        });
+
+        copyExportBtn.addEventListener('click', async () => {
+            const textToCopy = exportedHtmlOutput.value;
+            if (!textToCopy) return;
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(textToCopy);
+                } else {
+                    exportedHtmlOutput.focus();
+                    exportedHtmlOutput.select();
+                }
+                writerStatus.textContent = 'HTML snippet copied to clipboard.';
+                writerStatus.className = 'status-msg status-ok';
+            } catch (err) {
+                writerStatus.textContent = 'Select the text in the box and press Ctrl+C / Cmd+C to copy.';
+                writerStatus.className = 'status-msg status-err';
+            }
+        });
+
+        clearCustomPostsBtn.addEventListener('click', () => {
+            localStorage.removeItem(STORAGE_KEY);
+            loadCustomPosts();
+            codeExportBox.classList.remove('visible');
+            writerStatus.textContent = 'Saved custom posts cleared from this browser.';
+            writerStatus.className = 'status-msg status-ok';
+        });
+
+        loadCustomPosts();
+    </script>
+</body>
+</html>
